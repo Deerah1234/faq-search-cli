@@ -1,0 +1,4 @@
+Deposits & Refunds:
+- A 50% deposit is required to reserve a build slot.
+- Deposits are non-refundable once design or engineering work has started.
+- Unused prepaid sprint credits expire after 90 days.
